@@ -1,0 +1,994 @@
+2026-12-15T08:49:17.0515260Z ##[group]Run export THEOS=$HOME/theos
+2026-12-15T08:49:17.0515520Z [36;1mexport THEOS=$HOME/theos[0m
+2026-12-15T08:49:17.0515750Z [36;1mmake package FINALPACKAGE=1[0m
+2026-12-15T08:49:17.0557230Z shell: /bin/bash -e {0}
+2026-12-15T08:49:17.0557480Z env:
+2026-12-15T08:49:17.0557800Z   THEOS: /Users/runner/theos
+2026-12-15T08:49:17.0558110Z ##[endgroup]
+2026-12-15T08:49:23.0341220Z [0;36m==> [1;36mNotice:[m Build may be slow as Theos isn’t using all available CPU cores on this computer. Consider upgrading GNU Make: https://theos.dev/docs/parallel-building
+2026-12-15T08:49:23.2047780Z [1;31m> [1;3;39mMaking all for library Lumen…[m
+2026-12-15T08:49:26.1879420Z [0;34m==> [1;39mBuilding Swift support tools…[m
+2026-12-15T08:49:34.4903200Z Building for production...
+2026-12-15T08:49:34.4939410Z [0/7] Write sources
+2026-12-15T08:49:34.6002650Z [2/7] Write swift-version-7974D3F7F03D5E95.txt
+2026-12-15T08:49:36.6190150Z [4/9] Compiling FileMapGenerator main.swift
+2026-12-15T08:49:36.6206890Z [4/9] Write Objects.LinkFileList
+2026-12-15T08:49:36.9927560Z [5/9] Linking generate-output-file-map
+2026-12-15T08:49:37.9617360Z [7/9] Compiling SwiftcOutputParser FileLock.swift
+2026-12-15T08:49:37.9639920Z [7/9] Write Objects.LinkFileList
+2026-12-15T08:49:38.1992490Z [8/9] Linking parse-swiftc-output
+2026-12-15T08:49:38.2001960Z Build complete! (4.79s)
+2026-12-15T08:49:42.0918560Z [0;32m==> [1;39mCompiling ConsoleView.swift (arm64)…[m
+2026-12-15T08:49:42.0919910Z [0;32m==> [1;39mCompiling EditorView.swift (arm64)…[m
+2026-12-15T08:49:42.0921270Z [0;32m==> [1;39mCompiling Executorcore.swift (arm64)…[m
+2026-12-15T08:49:42.0922000Z [0;32m==> [1;39mCompiling LibraryView.swift (arm64)…[m
+2026-12-15T08:49:42.0922710Z [0;32m==> [1;39mCompiling LumenApp.swift (arm64)…[m
+2026-12-15T08:49:42.0923370Z [0;32m==> [1;39mCompiling LumenEntry.swift (arm64)…[m
+2026-12-15T08:49:42.0924050Z [0;32m==> [1;39mCompiling LumenPanel.swift (arm64)…[m
+2026-12-15T08:49:42.0924720Z [0;32m==> [1;39mCompiling StatusBar.swift (arm64)…[m
+2026-12-15T08:49:42.0925420Z [0;32m==> [1;39mCompiling Theme.swift (arm64)…[m
+2026-12-15T08:49:47.5265980Z ConsoleView.swift:37:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5266460Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5266660Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5266940Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5267410Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5267890Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5268210Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5268420Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5268650Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5269910Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5270120Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5270530Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5271370Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5271700Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5271980Z [0;36m35 |[0;0m                 Text("Консоль")
+2026-12-15T08:49:47.5272210Z [0;36m36 |[0;0m                     .font(.headline)
+2026-12-15T08:49:47.5273100Z [0;36m37 |[0;0m                     .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5273570Z    [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5274020Z    [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5274310Z [0;36m38 |[0;0m                 Spacer()
+2026-12-15T08:49:47.5274500Z [0;36m39 |[0;0m                 Button {
+2026-12-15T08:49:47.5274620Z 
+2026-12-15T08:49:47.5274870Z ConsoleView.swift:43:26: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5276100Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5276280Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5276480Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5277000Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5277380Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5277600Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5277740Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5277930Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5278090Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5278250Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5278580Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5279060Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5279430Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5279600Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5279760Z [0;36m41 |[0;0m                 } label: {
+2026-12-15T08:49:47.5280060Z [0;36m42 |[0;0m                     Image(systemName: "trash")
+2026-12-15T08:49:47.5280570Z [0;36m43 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5281150Z    [0;36m|[0;0m                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5289380Z    [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5289880Z [0;36m44 |[0;0m                 }
+2026-12-15T08:49:47.5290060Z [0;36m45 |[0;0m             }
+2026-12-15T08:49:47.5290160Z 
+2026-12-15T08:49:47.5290420Z ConsoleView.swift:53:34: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5290750Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5290880Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5291040Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5291460Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5291820Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5292020Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5292150Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5292290Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5292420Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5292570Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5292880Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5293240Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5293490Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5293650Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5293830Z [0;36m51 |[0;0m                             Text("Пусто")
+2026-12-15T08:49:47.5294090Z [0;36m52 |[0;0m                                 .font(.caption)
+2026-12-15T08:49:47.5294390Z [0;36m53 |[0;0m                                 .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5294840Z    [0;36m|[0;0m                                  |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5295620Z    [0;36m|[0;0m                                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5295910Z [0;36m54 |[0;0m                         }
+2026-12-15T08:49:47.5296140Z [0;36m55 |[0;0m                         ForEach(log.lines) { line in
+2026-12-15T08:49:47.5296320Z 
+2026-12-15T08:49:47.5296550Z ConsoleView.swift:58:53: [1;31merror: [1;39m'monospaced()' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5296950Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5297070Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5297230Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5297540Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5298040Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5298240Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5298370Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5298500Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5298640Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5298790Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5299100Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5299450Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5299690Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5299850Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5300220Z [0;36m56 |[0;0m                             HStack(alignment: .top, spacing: 6) {
+2026-12-15T08:49:47.5300630Z [0;36m57 |[0;0m                                 Text(Self.timeFormatter.string(from: line.timestamp))
+2026-12-15T08:49:47.5300980Z [0;36m58 |[0;0m                                     .font(.caption2.monospaced())
+2026-12-15T08:49:47.5301430Z    [0;36m|[0;0m                                                     |- [1;31merror: [1;39m'monospaced()' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5301930Z    [0;36m|[0;0m                                                     `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5302350Z [0;36m59 |[0;0m                                     .foregroundStyle(Theme.textSecondary.opacity(0.6))
+2026-12-15T08:49:47.5302680Z [0;36m60 |[0;0m                                 Text(line.text)
+2026-12-15T08:49:47.5302840Z 
+2026-12-15T08:49:47.5303090Z ConsoleView.swift:59:38: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5303420Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5303550Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5303710Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5304100Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5304500Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5304860Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5305080Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5305270Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5305490Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5305720Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5306050Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5306410Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5306660Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5306830Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5307080Z [0;36m57 |[0;0m                                 Text(Self.timeFormatter.string(from: line.timestamp))
+2026-12-15T08:49:47.5307440Z [0;36m58 |[0;0m                                     .font(.caption2.monospaced())
+2026-12-15T08:49:47.5307820Z [0;36m59 |[0;0m                                     .foregroundStyle(Theme.textSecondary.opacity(0.6))
+2026-12-15T08:49:47.5308400Z    [0;36m|[0;0m                                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5309090Z    [0;36m|[0;0m                                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5309530Z [0;36m60 |[0;0m                                 Text(line.text)
+2026-12-15T08:49:47.5309810Z [0;36m61 |[0;0m                                     .font(.caption.monospaced())
+2026-12-15T08:49:47.5309990Z 
+2026-12-15T08:49:47.5310250Z ConsoleView.swift:61:52: [1;31merror: [1;39m'monospaced()' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5310680Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5310810Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5310960Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5311410Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5311900Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5312130Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5312370Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5312580Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5312830Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5313050Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5313430Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5313880Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5314140Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5314330Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5314600Z [0;36m59 |[0;0m                                     .foregroundStyle(Theme.textSecondary.opacity(0.6))
+2026-12-15T08:49:47.5314940Z [0;36m60 |[0;0m                                 Text(line.text)
+2026-12-15T08:49:47.5315300Z [0;36m61 |[0;0m                                     .font(.caption.monospaced())
+2026-12-15T08:49:47.5315840Z    [0;36m|[0;0m                                                    |- [1;31merror: [1;39m'monospaced()' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5316430Z    [0;36m|[0;0m                                                    `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5316970Z [0;36m62 |[0;0m                                     .foregroundStyle(line.isError ? Theme.danger : Theme.textSecondary)
+2026-12-15T08:49:47.5317380Z [0;36m63 |[0;0m                             }
+2026-12-15T08:49:47.5317510Z 
+2026-12-15T08:49:47.5317840Z ConsoleView.swift:62:38: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5318290Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5318440Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5318760Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5319180Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5319740Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5320190Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5320400Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5320660Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5320910Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5321150Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5321530Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5322010Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5322260Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5322540Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5322800Z [0;36m60 |[0;0m                                 Text(line.text)
+2026-12-15T08:49:47.5323190Z [0;36m61 |[0;0m                                     .font(.caption.monospaced())
+2026-12-15T08:49:47.5323700Z [0;36m62 |[0;0m                                     .foregroundStyle(line.isError ? Theme.danger : Theme.textSecondary)
+2026-12-15T08:49:47.5324330Z    [0;36m|[0;0m                                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5325140Z    [0;36m|[0;0m                                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5325510Z [0;36m63 |[0;0m                             }
+2026-12-15T08:49:47.5325840Z [0;36m64 |[0;0m                             .id(line.id)
+2026-12-15T08:49:47.5326040Z 
+2026-12-15T08:49:47.5326320Z ConsoleView.swift:76:14: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5326770Z [0;36m21 |[0;0m }
+2026-12-15T08:49:47.5326980Z [0;36m22 |[0;0m 
+2026-12-15T08:49:47.5327190Z [0;36m23 |[0;0m struct ConsoleView: View {
+2026-12-15T08:49:47.5327820Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5328210Z [0;36m24 |[0;0m     @ObservedObject var log: ConsoleLog
+2026-12-15T08:49:47.5328540Z [0;36m25 |[0;0m 
+2026-12-15T08:49:47.5328730Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5329010Z [0;36m30 |[0;0m     }()
+2026-12-15T08:49:47.5329210Z [0;36m31 |[0;0m 
+2026-12-15T08:49:47.5329510Z [0;36m32 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5329940Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5330380Z [0;36m33 |[0;0m         VStack(alignment: .leading, spacing: 10) {
+2026-12-15T08:49:47.5330780Z [0;36m34 |[0;0m             HStack {
+2026-12-15T08:49:47.5330960Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5331240Z [0;36m74 |[0;0m             .frame(minHeight: 260)
+2026-12-15T08:49:47.5331500Z [0;36m75 |[0;0m             .padding(10)
+2026-12-15T08:49:47.5331970Z [0;36m76 |[0;0m             .background(Color.black.opacity(0.25), in: RoundedRectangle(cornerRadius: 12))
+2026-12-15T08:49:47.5332590Z    [0;36m|[0;0m              |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5333080Z    [0;36m|[0;0m              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5333480Z [0;36m77 |[0;0m         }
+2026-12-15T08:49:47.5333800Z [0;36m78 |[0;0m         .glassPanel()
+2026-12-15T08:49:47.5333940Z 
+2026-12-15T08:49:47.5334320Z EditorView.swift:30:34: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5334790Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5334960Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5335240Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5335640Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5336140Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5336480Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5337090Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5337590Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5338030Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5338300Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5338720Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5339080Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5339380Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5339630Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5339910Z  [0;36m28 |[0;0m                                 .padding(.horizontal, 12)
+2026-12-15T08:49:47.5340310Z  [0;36m29 |[0;0m                                 .padding(.vertical, 6)
+2026-12-15T08:49:47.5340610Z  [0;36m30 |[0;0m                                 .background(
+2026-12-15T08:49:47.5341180Z     [0;36m|[0;0m                                  |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5341800Z     [0;36m|[0;0m                                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5342430Z  [0;36m31 |[0;0m                                     i == activeTab ? Theme.accent : Color.white.opacity(0.08),
+2026-12-15T08:49:47.5342810Z  [0;36m32 |[0;0m                                     in: Capsule()
+2026-12-15T08:49:47.5342970Z 
+2026-12-15T08:49:47.5343310Z EditorView.swift:34:34: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5353890Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5354090Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5354250Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5354580Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5355170Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5355430Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5355620Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5355800Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5356040Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5356310Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5356740Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5357060Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5357270Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5357450Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5357640Z  [0;36m32 |[0;0m                                     in: Capsule()
+2026-12-15T08:49:47.5357890Z  [0;36m33 |[0;0m                                 )
+2026-12-15T08:49:47.5358240Z  [0;36m34 |[0;0m                                 .foregroundStyle(i == activeTab ? .black : Theme.textSecondary)
+2026-12-15T08:49:47.5358780Z     [0;36m|[0;0m                                  |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5359270Z     [0;36m|[0;0m                                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5359580Z  [0;36m35 |[0;0m                         }
+2026-12-15T08:49:47.5359780Z  [0;36m36 |[0;0m                     }
+2026-12-15T08:49:47.5359890Z 
+2026-12-15T08:49:47.5360170Z EditorView.swift:44:30: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5360530Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5360670Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5360830Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5361150Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5361500Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5361750Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5361940Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5362130Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5362350Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5362510Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5362830Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5363160Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5363370Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5363540Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5363730Z  [0;36m42 |[0;0m                             .font(.caption)
+2026-12-15T08:49:47.5363990Z  [0;36m43 |[0;0m                             .padding(8)
+2026-12-15T08:49:47.5364310Z  [0;36m44 |[0;0m                             .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5364810Z     [0;36m|[0;0m                              |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5365310Z     [0;36m|[0;0m                              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5365930Z  [0;36m45 |[0;0m                             .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5366220Z  [0;36m46 |[0;0m                     }
+2026-12-15T08:49:47.5366350Z 
+2026-12-15T08:49:47.5366610Z EditorView.swift:45:30: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5366970Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5367120Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5367300Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5367630Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5368150Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5368400Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5368600Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5368800Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5369030Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5369190Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5369520Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5369850Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5370070Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5370250Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5370430Z  [0;36m43 |[0;0m                             .padding(8)
+2026-12-15T08:49:47.5370740Z  [0;36m44 |[0;0m                             .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5371090Z  [0;36m45 |[0;0m                             .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5371540Z     [0;36m|[0;0m                              |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5372010Z     [0;36m|[0;0m                              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5372310Z  [0;36m46 |[0;0m                     }
+2026-12-15T08:49:47.5372510Z  [0;36m47 |[0;0m                 }
+2026-12-15T08:49:47.5372620Z 
+2026-12-15T08:49:47.5372890Z EditorView.swift:56:14: [1;31merror: [1;39m'scrollContentBackground' is only available in iOS 16.0 or newer[0;0m
+2026-12-15T08:49:47.5373260Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5373400Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5373550Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5373870Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5374210Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5374450Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5374640Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5374820Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5375030Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5375180Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5375500Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5375820Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5376020Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5376210Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5376350Z  [0;36m54 |[0;0m             ))
+2026-12-15T08:49:47.5376590Z  [0;36m55 |[0;0m             .font(.system(.body, design: .monospaced))
+2026-12-15T08:49:47.5379880Z  [0;36m56 |[0;0m             .scrollContentBackground(.hidden)
+2026-12-15T08:49:47.5380310Z     [0;36m|[0;0m              |- [1;31merror: [1;39m'scrollContentBackground' is only available in iOS 16.0 or newer[0;0m
+2026-12-15T08:49:47.5380770Z     [0;36m|[0;0m              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5381090Z  [0;36m57 |[0;0m             .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5381510Z  [0;36m58 |[0;0m             .frame(minHeight: 220)
+2026-12-15T08:49:47.5381650Z 
+2026-12-15T08:49:47.5381890Z EditorView.swift:57:14: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5382220Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5382370Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5382520Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5382850Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5383190Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5383430Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5383730Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5383920Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5384130Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5384290Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5384620Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5384940Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5385150Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5385330Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5385530Z  [0;36m55 |[0;0m             .font(.system(.body, design: .monospaced))
+2026-12-15T08:49:47.5385830Z  [0;36m56 |[0;0m             .scrollContentBackground(.hidden)
+2026-12-15T08:49:47.5386110Z  [0;36m57 |[0;0m             .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5386520Z     [0;36m|[0;0m              |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5386950Z     [0;36m|[0;0m              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5387250Z  [0;36m58 |[0;0m             .frame(minHeight: 220)
+2026-12-15T08:49:47.5387480Z  [0;36m59 |[0;0m             .padding(10)
+2026-12-15T08:49:47.5387600Z 
+2026-12-15T08:49:47.5387890Z EditorView.swift:60:14: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5388240Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5388380Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5388540Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5388860Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5389200Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5389550Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5389810Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5390040Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5390280Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5390480Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5390850Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5391180Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5391390Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5391570Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5391740Z  [0;36m58 |[0;0m             .frame(minHeight: 220)
+2026-12-15T08:49:47.5391950Z  [0;36m59 |[0;0m             .padding(10)
+2026-12-15T08:49:47.5392300Z  [0;36m60 |[0;0m             .background(Color.black.opacity(0.25), in: RoundedRectangle(cornerRadius: 12))
+2026-12-15T08:49:47.5392860Z     [0;36m|[0;0m              |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5393390Z     [0;36m|[0;0m              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5393650Z  [0;36m61 |[0;0m 
+2026-12-15T08:49:47.5393800Z  [0;36m62 |[0;0m             // Run row
+2026-12-15T08:49:47.5393920Z 
+2026-12-15T08:49:47.5394120Z EditorView.swift:69:44: [1;31merror: [1;39m'tint' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5394560Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5394700Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5394850Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5395170Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5395500Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5395750Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5395940Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5396120Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5396330Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5396580Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5396910Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5397230Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5397440Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5397630Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5397810Z  [0;36m67 |[0;0m                     HStack(spacing: 6) {
+2026-12-15T08:49:47.5398120Z  [0;36m68 |[0;0m                         if isRunning {
+2026-12-15T08:49:47.5398460Z  [0;36m69 |[0;0m                             ProgressView().tint(.black)
+2026-12-15T08:49:47.5398860Z     [0;36m|[0;0m                                            |- [1;31merror: [1;39m'tint' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5399330Z     [0;36m|[0;0m                                            `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5399650Z  [0;36m70 |[0;0m                         } else {
+2026-12-15T08:49:47.5399920Z  [0;36m71 |[0;0m                             Image(systemName: "play.fill")
+2026-12-15T08:49:47.5400100Z 
+2026-12-15T08:49:47.5400360Z EditorView.swift:76:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5400690Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5400830Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5400990Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5401350Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5401780Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5402020Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5402210Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5402400Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5402610Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5405320Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5405660Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5405980Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5406190Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5406370Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5406520Z  [0;36m74 |[0;0m                     }
+2026-12-15T08:49:47.5406770Z  [0;36m75 |[0;0m                     .font(.subheadline.weight(.semibold))
+2026-12-15T08:49:47.5407050Z  [0;36m76 |[0;0m                     .foregroundStyle(.black)
+2026-12-15T08:49:47.5407490Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5408020Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5408350Z  [0;36m77 |[0;0m                     .padding(.horizontal, 20)
+2026-12-15T08:49:47.5408620Z  [0;36m78 |[0;0m                     .padding(.vertical, 10)
+2026-12-15T08:49:47.5408770Z 
+2026-12-15T08:49:47.5409050Z EditorView.swift:79:22: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5409580Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5409760Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5409960Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5410270Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5410620Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5410870Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5411090Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5411330Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5411570Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5411730Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5412190Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5412540Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5412820Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5413040Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5413230Z  [0;36m77 |[0;0m                     .padding(.horizontal, 20)
+2026-12-15T08:49:47.5413570Z  [0;36m78 |[0;0m                     .padding(.vertical, 10)
+2026-12-15T08:49:47.5413940Z  [0;36m79 |[0;0m                     .background(Theme.accent, in: Capsule())
+2026-12-15T08:49:47.5414490Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5414960Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5415250Z  [0;36m80 |[0;0m                 }
+2026-12-15T08:49:47.5415460Z  [0;36m81 |[0;0m                 .disabled(isRunning)
+2026-12-15T08:49:47.5415600Z 
+2026-12-15T08:49:47.5415840Z EditorView.swift:89:26: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5416170Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5416310Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5416520Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5416920Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5417260Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5417520Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5417770Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5418000Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5418210Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5418360Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5418780Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5419120Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5419370Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5419600Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5419770Z  [0;36m87 |[0;0m                 } label: {
+2026-12-15T08:49:47.5420010Z  [0;36m88 |[0;0m                     Image(systemName: "trash")
+2026-12-15T08:49:47.5420300Z  [0;36m89 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5420730Z     [0;36m|[0;0m                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5421180Z     [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5421480Z  [0;36m90 |[0;0m                         .padding(10)
+2026-12-15T08:49:47.5421790Z  [0;36m91 |[0;0m                         .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5422000Z 
+2026-12-15T08:49:47.5422360Z EditorView.swift:91:26: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5422750Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5422900Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5423280Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5423610Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5423990Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5424310Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5424500Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5424690Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5424900Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5425050Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5425370Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5425800Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5426010Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5426220Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5426500Z  [0;36m89 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5426840Z  [0;36m90 |[0;0m                         .padding(10)
+2026-12-15T08:49:47.5427230Z  [0;36m91 |[0;0m                         .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5427700Z     [0;36m|[0;0m                          |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5428170Z     [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5428460Z  [0;36m92 |[0;0m                 }
+2026-12-15T08:49:47.5428650Z  [0;36m93 |[0;0m 
+2026-12-15T08:49:47.5428750Z 
+2026-12-15T08:49:47.5429070Z EditorView.swift:98:26: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5429400Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5429640Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5429850Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5432770Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5433120Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5433370Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5433560Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5433740Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5433950Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5434130Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5434460Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5434770Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5434980Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5435160Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5435310Z  [0;36m96 |[0;0m                 } label: {
+2026-12-15T08:49:47.5435570Z  [0;36m97 |[0;0m                     Image(systemName: "square.and.arrow.down")
+2026-12-15T08:49:47.5435900Z  [0;36m98 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5436330Z     [0;36m|[0;0m                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5436780Z     [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5437090Z  [0;36m99 |[0;0m                         .padding(10)
+2026-12-15T08:49:47.5437460Z [0;36m100 |[0;0m                         .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5437730Z 
+2026-12-15T08:49:47.5438000Z EditorView.swift:100:26: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5438370Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5438500Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5438660Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5439210Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5439640Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5439970Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5440180Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5440430Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5440680Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5440840Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5441170Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5441490Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5441810Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5441990Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5442200Z  [0;36m98 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5442470Z  [0;36m99 |[0;0m                         .padding(10)
+2026-12-15T08:49:47.5442790Z [0;36m100 |[0;0m                         .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5443280Z     [0;36m|[0;0m                          |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5443750Z     [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5444030Z [0;36m101 |[0;0m                 }
+2026-12-15T08:49:47.5444220Z [0;36m102 |[0;0m             }
+2026-12-15T08:49:47.5444310Z 
+2026-12-15T08:49:47.5444560Z EditorView.swift:111:26: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5444910Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5445050Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5445200Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5445520Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5445870Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5446160Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5446350Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5446530Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5446750Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5446900Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5447220Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5447540Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5447750Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5447930Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5448120Z [0;36m109 |[0;0m                     Text(lastRunOutput)
+2026-12-15T08:49:47.5448380Z [0;36m110 |[0;0m                         .font(.caption)
+2026-12-15T08:49:47.5448660Z [0;36m111 |[0;0m                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5449090Z     [0;36m|[0;0m                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5449550Z     [0;36m|[0;0m                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5449860Z [0;36m112 |[0;0m                         .lineLimit(2)
+2026-12-15T08:49:47.5450090Z [0;36m113 |[0;0m                     Spacer()
+2026-12-15T08:49:47.5450220Z 
+2026-12-15T08:49:47.5450500Z EditorView.swift:117:18: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5450860Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5451000Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5451160Z  [0;36m10 |[0;0m struct EditorView: View {
+2026-12-15T08:49:47.5451490Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5451960Z  [0;36m11 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5452200Z  [0;36m12 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5452390Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5452580Z  [0;36m15 |[0;0m     @State private var isRunning = false
+2026-12-15T08:49:47.5452780Z  [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5452940Z  [0;36m17 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5453260Z     [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5453590Z  [0;36m18 |[0;0m         VStack(spacing: 12) {
+2026-12-15T08:49:47.5453790Z  [0;36m19 |[0;0m             // Tab strip
+2026-12-15T08:49:47.5454070Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5454250Z [0;36m115 |[0;0m                 .padding(.horizontal, 12)
+2026-12-15T08:49:47.5454510Z [0;36m116 |[0;0m                 .padding(.vertical, 8)
+2026-12-15T08:49:47.5454900Z [0;36m117 |[0;0m                 .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 10))
+2026-12-15T08:49:47.5455430Z     [0;36m|[0;0m                  |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5455890Z     [0;36m|[0;0m                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5458700Z [0;36m118 |[0;0m             }
+2026-12-15T08:49:47.5458880Z [0;36m119 |[0;0m         }
+2026-12-15T08:49:47.5458970Z 
+2026-12-15T08:49:47.5459220Z LibraryView.swift:25:18: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5459550Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5459680Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5459840Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5460160Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5460470Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5460700Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5460890Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5461020Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5461160Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5461310Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5461630Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5461980Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5462250Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5462470Z [0;36m24 |[0;0m                 .font(.headline)
+2026-12-15T08:49:47.5462730Z [0;36m25 |[0;0m                 .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5463140Z    [0;36m|[0;0m                  |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5463570Z    [0;36m|[0;0m                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5463840Z [0;36m26 |[0;0m 
+2026-12-15T08:49:47.5464000Z [0;36m27 |[0;0m             if saved.isEmpty {
+2026-12-15T08:49:47.5464130Z 
+2026-12-15T08:49:47.5464380Z LibraryView.swift:30:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5464720Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5464850Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5465010Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5465330Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5465650Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5465870Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5466070Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5466210Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5466350Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5466500Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5466940Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5467300Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5467550Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5467740Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5467930Z [0;36m28 |[0;0m                 Text("Нет сохранённых скриптов")
+2026-12-15T08:49:47.5468190Z [0;36m29 |[0;0m                     .font(.subheadline)
+2026-12-15T08:49:47.5468460Z [0;36m30 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5468880Z    [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5469450Z    [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5469930Z [0;36m31 |[0;0m                     .padding(.vertical, 20)
+2026-12-15T08:49:47.5470230Z [0;36m32 |[0;0m                     .frame(maxWidth: .infinity)
+2026-12-15T08:49:47.5470400Z 
+2026-12-15T08:49:47.5470650Z LibraryView.swift:44:42: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5470980Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5471120Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5471270Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5471580Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5471890Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5472120Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5472300Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5472440Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5472580Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5472730Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5473040Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5473400Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5473650Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5473840Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5474010Z [0;36m42 |[0;0m                                 HStack {
+2026-12-15T08:49:47.5474290Z [0;36m43 |[0;0m                                     Image(systemName: "doc.text")
+2026-12-15T08:49:47.5474610Z [0;36m44 |[0;0m                                         .foregroundStyle(Theme.accent)
+2026-12-15T08:49:47.5475060Z    [0;36m|[0;0m                                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5475540Z    [0;36m|[0;0m                                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5475920Z [0;36m45 |[0;0m                                     VStack(alignment: .leading, spacing: 2) {
+2026-12-15T08:49:47.5476230Z [0;36m46 |[0;0m                                         Text(item.name)
+2026-12-15T08:49:47.5476400Z 
+2026-12-15T08:49:47.5476650Z LibraryView.swift:48:46: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5476980Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5477110Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5477270Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5477580Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5477890Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5478120Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5478310Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5478450Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5478590Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5478740Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5479060Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5479560Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5479820Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5480000Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5480190Z [0;36m46 |[0;0m                                         Text(item.name)
+2026-12-15T08:49:47.5482890Z [0;36m47 |[0;0m                                             .font(.subheadline.weight(.medium))
+2026-12-15T08:49:47.5483240Z [0;36m48 |[0;0m                                             .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5483700Z    [0;36m|[0;0m                                              |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5484300Z    [0;36m|[0;0m                                              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5484650Z [0;36m49 |[0;0m                                         Text(item.preview)
+2026-12-15T08:49:47.5484940Z [0;36m50 |[0;0m                                             .font(.caption)
+2026-12-15T08:49:47.5485100Z 
+2026-12-15T08:49:47.5485350Z LibraryView.swift:51:46: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5485690Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5485820Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5485980Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5486290Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5486600Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5486830Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5487030Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5487160Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5487300Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5487460Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5487770Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5488120Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5488380Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5488560Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5488760Z [0;36m49 |[0;0m                                         Text(item.preview)
+2026-12-15T08:49:47.5489050Z [0;36m50 |[0;0m                                             .font(.caption)
+2026-12-15T08:49:47.5489380Z [0;36m51 |[0;0m                                             .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5489840Z    [0;36m|[0;0m                                              |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5490330Z    [0;36m|[0;0m                                              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5490680Z [0;36m52 |[0;0m                                             .lineLimit(1)
+2026-12-15T08:49:47.5490940Z [0;36m53 |[0;0m                                     }
+2026-12-15T08:49:47.5491070Z 
+2026-12-15T08:49:47.5491320Z LibraryView.swift:57:42: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5491650Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5491790Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5491950Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5492260Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5492570Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5492790Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5492990Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5493120Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5493260Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5493410Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5493800Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5494160Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5494410Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5494600Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5494810Z [0;36m55 |[0;0m                                     Image(systemName: "chevron.right")
+2026-12-15T08:49:47.5495110Z [0;36m56 |[0;0m                                         .font(.caption)
+2026-12-15T08:49:47.5495420Z [0;36m57 |[0;0m                                         .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5495880Z    [0;36m|[0;0m                                          |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5496460Z    [0;36m|[0;0m                                          `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5496780Z [0;36m58 |[0;0m                                 }
+2026-12-15T08:49:47.5497020Z [0;36m59 |[0;0m                                 .padding(10)
+2026-12-15T08:49:47.5497170Z 
+2026-12-15T08:49:47.5497450Z LibraryView.swift:60:34: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5497850Z  [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5498030Z  [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5498220Z [0;36m10 |[0;0m struct LibraryView: View {
+2026-12-15T08:49:47.5498540Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5498860Z [0;36m11 |[0;0m     @Binding var tabs: [Tab]
+2026-12-15T08:49:47.5499090Z [0;36m12 |[0;0m     @Binding var activeTab: Int
+2026-12-15T08:49:47.5499280Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5499410Z [0;36m19 |[0;0m     ]
+2026-12-15T08:49:47.5499560Z [0;36m20 |[0;0m 
+2026-12-15T08:49:47.5499710Z [0;36m21 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5500030Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5500390Z [0;36m22 |[0;0m         VStack(alignment: .leading, spacing: 12) {
+2026-12-15T08:49:47.5500650Z [0;36m23 |[0;0m             Text("Библиотека")
+2026-12-15T08:49:47.5500840Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5501000Z [0;36m58 |[0;0m                                 }
+2026-12-15T08:49:47.5501250Z [0;36m59 |[0;0m                                 .padding(10)
+2026-12-15T08:49:47.5501650Z [0;36m60 |[0;0m                                 .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 10))
+2026-12-15T08:49:47.5502210Z    [0;36m|[0;0m                                  |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5502700Z    [0;36m|[0;0m                                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5503000Z [0;36m61 |[0;0m                             }
+2026-12-15T08:49:47.5503200Z [0;36m62 |[0;0m                         }
+2026-12-15T08:49:47.5503320Z 
+2026-12-15T08:49:47.5503560Z LumenPanel.swift:80:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5503890Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5504020Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5504180Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5504500Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5504860Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5505170Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5505420Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5505560Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5508140Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5508340Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5508780Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5509110Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5509310Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5509480Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5509780Z  [0;36m78 |[0;0m                     .frame(width: 32, height: 32)
+2026-12-15T08:49:47.5510160Z  [0;36m79 |[0;0m                 Image(systemName: "bolt.fill")
+2026-12-15T08:49:47.5510440Z  [0;36m80 |[0;0m                     .foregroundStyle(.black)
+2026-12-15T08:49:47.5510840Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5511410Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5511750Z  [0;36m81 |[0;0m                     .font(.system(size: 15, weight: .bold))
+2026-12-15T08:49:47.5512000Z  [0;36m82 |[0;0m             }
+2026-12-15T08:49:47.5512100Z 
+2026-12-15T08:49:47.5512340Z LumenPanel.swift:86:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5512670Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5512820Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5512980Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5513300Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5513650Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5514050Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5514330Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5514460Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5514610Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5514790Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5515140Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5515480Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5515680Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5515860Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5516010Z  [0;36m84 |[0;0m                 Text("Lumen")
+2026-12-15T08:49:47.5516230Z  [0;36m85 |[0;0m                     .font(.headline)
+2026-12-15T08:49:47.5516500Z  [0;36m86 |[0;0m                     .foregroundStyle(Theme.textPrimary)
+2026-12-15T08:49:47.5516920Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5517360Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5517670Z  [0;36m87 |[0;0m                 Text("Меню скриптов")
+2026-12-15T08:49:47.5517910Z  [0;36m88 |[0;0m                     .font(.caption2)
+2026-12-15T08:49:47.5518050Z 
+2026-12-15T08:49:47.5518300Z LumenPanel.swift:89:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5518630Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5518760Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5518920Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5519240Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5519590Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5519900Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5520140Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5520270Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5520420Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5520590Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5520940Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5521320Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5521520Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5521690Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5521860Z  [0;36m87 |[0;0m                 Text("Меню скриптов")
+2026-12-15T08:49:47.5522090Z  [0;36m88 |[0;0m                     .font(.caption2)
+2026-12-15T08:49:47.5522360Z  [0;36m89 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5522780Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5523220Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5523620Z  [0;36m90 |[0;0m             }
+2026-12-15T08:49:47.5523800Z  [0;36m91 |[0;0m             Spacer()
+2026-12-15T08:49:47.5523910Z 
+2026-12-15T08:49:47.5524210Z LumenPanel.swift:94:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5524620Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5524750Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5524910Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5525230Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5525580Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5525900Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5526140Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5526280Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5526420Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5526600Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5526950Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5527280Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5527490Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5527660Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5527850Z  [0;36m92 |[0;0m             Button { isMinimized.toggle() } label: {
+2026-12-15T08:49:47.5528220Z  [0;36m93 |[0;0m                 Image(systemName: "minus")
+2026-12-15T08:49:47.5528600Z  [0;36m94 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5529150Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5529700Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5530090Z  [0;36m95 |[0;0m                     .padding(6)
+2026-12-15T08:49:47.5530400Z  [0;36m96 |[0;0m                     .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5530670Z 
+2026-12-15T08:49:47.5530990Z LumenPanel.swift:96:22: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5531430Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5531610Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5534700Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5535120Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5535560Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5535970Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5536240Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5536380Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5536540Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5536770Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5537210Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5537590Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5537970Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5538190Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5538460Z  [0;36m94 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5538780Z  [0;36m95 |[0;0m                     .padding(6)
+2026-12-15T08:49:47.5539140Z  [0;36m96 |[0;0m                     .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5539740Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5540320Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5540660Z  [0;36m97 |[0;0m             }
+2026-12-15T08:49:47.5540970Z  [0;36m98 |[0;0m             Button { isVisible = false } label: {
+2026-12-15T08:49:47.5541190Z 
+2026-12-15T08:49:47.5541510Z LumenPanel.swift:100:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5541930Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5542070Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5542300Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5542720Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5543070Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5543470Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5543740Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5543870Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5544040Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5544270Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5544670Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5545090Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5545360Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5545580Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5545800Z  [0;36m98 |[0;0m             Button { isVisible = false } label: {
+2026-12-15T08:49:47.5546160Z  [0;36m99 |[0;0m                 Image(systemName: "xmark")
+2026-12-15T08:49:47.5546470Z [0;36m100 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5546890Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5547330Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5547620Z [0;36m101 |[0;0m                     .padding(6)
+2026-12-15T08:49:47.5547920Z [0;36m102 |[0;0m                     .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5548120Z 
+2026-12-15T08:49:47.5548390Z LumenPanel.swift:102:22: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5548750Z   [0;36m8 |[0;0m }
+2026-12-15T08:49:47.5548890Z   [0;36m9 |[0;0m 
+2026-12-15T08:49:47.5549050Z  [0;36m10 |[0;0m struct LumenPanel: View {
+2026-12-15T08:49:47.5549360Z     [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5549790Z  [0;36m11 |[0;0m     @StateObject private var core = CoreManager()
+2026-12-15T08:49:47.5550200Z  [0;36m12 |[0;0m     @StateObject private var consoleLog = ConsoleLog()
+2026-12-15T08:49:47.5550440Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5550570Z  [0;36m71 |[0;0m     }
+2026-12-15T08:49:47.5550720Z  [0;36m72 |[0;0m 
+2026-12-15T08:49:47.5550890Z  [0;36m73 |[0;0m     private var header: some View {
+2026-12-15T08:49:47.5551240Z     [0;36m|[0;0m                 `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5551570Z  [0;36m74 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5551780Z  [0;36m75 |[0;0m             ZStack {
+2026-12-15T08:49:47.5552020Z     [0;36m:[0;0m
+2026-12-15T08:49:47.5552220Z [0;36m100 |[0;0m                     .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5552490Z [0;36m101 |[0;0m                     .padding(6)
+2026-12-15T08:49:47.5552780Z [0;36m102 |[0;0m                     .background(Color.white.opacity(0.08), in: Circle())
+2026-12-15T08:49:47.5553250Z     [0;36m|[0;0m                      |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5553720Z     [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5553990Z [0;36m103 |[0;0m             }
+2026-12-15T08:49:47.5554220Z [0;36m104 |[0;0m         }
+2026-12-15T08:49:47.5554320Z 
+2026-12-15T08:49:47.5554560Z StatusBar.swift:15:18: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5554910Z  [0;36m2 |[0;0m import SwiftUI
+2026-12-15T08:49:47.5555070Z  [0;36m3 |[0;0m 
+2026-12-15T08:49:47.5555230Z  [0;36m4 |[0;0m struct StatusBar: View {
+2026-12-15T08:49:47.5555540Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5555870Z  [0;36m5 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5556080Z  [0;36m6 |[0;0m 
+2026-12-15T08:49:47.5556230Z  [0;36m7 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5556540Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5556860Z  [0;36m8 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5557060Z  [0;36m9 |[0;0m             Circle()
+2026-12-15T08:49:47.5557240Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5557410Z [0;36m13 |[0;0m             Text(core.statusText)
+2026-12-15T08:49:47.5557650Z [0;36m14 |[0;0m                 .font(.subheadline)
+2026-12-15T08:49:47.5557910Z [0;36m15 |[0;0m                 .foregroundStyle(Theme.textSecondary)
+2026-12-15T08:49:47.5558340Z    [0;36m|[0;0m                  |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5558780Z    [0;36m|[0;0m                  `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5559040Z [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5559190Z [0;36m17 |[0;0m             Spacer()
+2026-12-15T08:49:47.5559300Z 
+2026-12-15T08:49:47.5562070Z StatusBar.swift:30:22: [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5562440Z  [0;36m2 |[0;0m import SwiftUI
+2026-12-15T08:49:47.5562600Z  [0;36m3 |[0;0m 
+2026-12-15T08:49:47.5562760Z  [0;36m4 |[0;0m struct StatusBar: View {
+2026-12-15T08:49:47.5563080Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5563420Z  [0;36m5 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5563630Z  [0;36m6 |[0;0m 
+2026-12-15T08:49:47.5563790Z  [0;36m7 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5564120Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5564430Z  [0;36m8 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5564640Z  [0;36m9 |[0;0m             Circle()
+2026-12-15T08:49:47.5564810Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5565040Z [0;36m28 |[0;0m                 Text(core.isConnected ? "Отключить" : "Подключить")
+2026-12-15T08:49:47.5565350Z [0;36m29 |[0;0m                     .font(.caption.weight(.semibold))
+2026-12-15T08:49:47.5565630Z [0;36m30 |[0;0m                     .foregroundStyle(.black)
+2026-12-15T08:49:47.5566050Z    [0;36m|[0;0m                      |- [1;31merror: [1;39m'foregroundStyle' is only available in iOS 17.0 or newer[0;0m
+2026-12-15T08:49:47.5566500Z    [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5566820Z [0;36m31 |[0;0m                     .padding(.horizontal, 12)
+2026-12-15T08:49:47.5567190Z [0;36m32 |[0;0m                     .padding(.vertical, 6)
+2026-12-15T08:49:47.5567350Z 
+2026-12-15T08:49:47.5567630Z StatusBar.swift:33:22: [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5568000Z  [0;36m2 |[0;0m import SwiftUI
+2026-12-15T08:49:47.5568160Z  [0;36m3 |[0;0m 
+2026-12-15T08:49:47.5568320Z  [0;36m4 |[0;0m struct StatusBar: View {
+2026-12-15T08:49:47.5568630Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5568970Z  [0;36m5 |[0;0m     @ObservedObject var core: CoreManager
+2026-12-15T08:49:47.5569240Z  [0;36m6 |[0;0m 
+2026-12-15T08:49:47.5569400Z  [0;36m7 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5569720Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5570040Z  [0;36m8 |[0;0m         HStack(spacing: 10) {
+2026-12-15T08:49:47.5570250Z  [0;36m9 |[0;0m             Circle()
+2026-12-15T08:49:47.5570420Z    [0;36m:[0;0m
+2026-12-15T08:49:47.5570610Z [0;36m31 |[0;0m                     .padding(.horizontal, 12)
+2026-12-15T08:49:47.5570870Z [0;36m32 |[0;0m                     .padding(.vertical, 6)
+2026-12-15T08:49:47.5571160Z [0;36m33 |[0;0m                     .background(Theme.accent, in: Capsule())
+2026-12-15T08:49:47.5571610Z    [0;36m|[0;0m                      |- [1;31merror: [1;39m'background(_:in:fillStyle:)' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5572070Z    [0;36m|[0;0m                      `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5572350Z [0;36m34 |[0;0m             }
+2026-12-15T08:49:47.5572520Z [0;36m35 |[0;0m         }
+2026-12-15T08:49:47.5572610Z 
+2026-12-15T08:49:47.5573060Z Theme.swift:21:14: [1;33mwarning: [1;39mconformance of 'Material' to 'ShapeStyle' is only available in iOS 15.0 or newer; this is an error in the Swift 6 language mode[0;0m
+2026-12-15T08:49:47.5573560Z [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5573860Z [0;36m17 |[0;0m /// Frosted glass background so the scene behind stays visible, per the reference image.
+2026-12-15T08:49:47.5574230Z [0;36m18 |[0;0m struct GlassBackground: View {
+2026-12-15T08:49:47.5574560Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5574860Z [0;36m19 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5575180Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5575610Z [0;36m20 |[0;0m         RoundedRectangle(cornerRadius: Theme.cornerRadius, style: .continuous)
+2026-12-15T08:49:47.5575960Z [0;36m21 |[0;0m             .fill(.ultraThinMaterial)
+2026-12-15T08:49:47.5576520Z    [0;36m|[0;0m              |- [1;33mwarning: [1;39mconformance of 'Material' to 'ShapeStyle' is only available in iOS 15.0 or newer; this is an error in the Swift 6 language mode[0;0m
+2026-12-15T08:49:47.5577120Z    [0;36m|[0;0m              `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5577390Z [0;36m22 |[0;0m             .overlay(
+2026-12-15T08:49:47.5577720Z [0;36m23 |[0;0m                 RoundedRectangle(cornerRadius: Theme.cornerRadius, style: .continuous)
+2026-12-15T08:49:47.5577970Z 
+2026-12-15T08:49:47.5578200Z Theme.swift:21:20: [1;31merror: [1;39m'ultraThinMaterial' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5578530Z [0;36m16 |[0;0m 
+2026-12-15T08:49:47.5578830Z [0;36m17 |[0;0m /// Frosted glass background so the scene behind stays visible, per the reference image.
+2026-12-15T08:49:47.5579200Z [0;36m18 |[0;0m struct GlassBackground: View {
+2026-12-15T08:49:47.5579520Z    [0;36m|[0;0m        `- [1;39mnote: [1;39madd '@available' attribute to enclosing struct[0;0m
+2026-12-15T08:49:47.5579830Z [0;36m19 |[0;0m     var body: some View {
+2026-12-15T08:49:47.5580210Z    [0;36m|[0;0m         `- [1;39mnote: [1;39madd '@available' attribute to enclosing property[0;0m
+2026-12-15T08:49:47.5580650Z [0;36m20 |[0;0m         RoundedRectangle(cornerRadius: Theme.cornerRadius, style: .continuous)
+2026-12-15T08:49:47.5581000Z [0;36m21 |[0;0m             .fill(.ultraThinMaterial)
+2026-12-15T08:49:47.5581490Z    [0;36m|[0;0m                    |- [1;31merror: [1;39m'ultraThinMaterial' is only available in iOS 15.0 or newer[0;0m
+2026-12-15T08:49:47.5581930Z    [0;36m|[0;0m                    `- [1;39mnote: [1;39madd 'if #available' version check[0;0m
+2026-12-15T08:49:47.5582210Z [0;36m22 |[0;0m             .overlay(
+2026-12-15T08:49:47.5582630Z [0;36m23 |[0;0m                 RoundedRectangle(cornerRadius: Theme.cornerRadius, style: .continuous)
+2026-12-15T08:49:47.5582880Z 
+2026-12-15T08:49:47.5582980Z make[4]: *** [internal-swift-Lumen-arm64] Error 1
+2026-12-15T08:49:47.5583290Z make[3]: *** [/Users/runner/work/Robloox-/Robloox-/.theos/obj/arm64/.swift-stamp] Error 2
+2026-12-15T08:49:47.5583680Z make[2]: *** [/Users/runner/work/Robloox-/Robloox-/.theos/obj/arm64/Lumen.dylib] Error 2
+2026-12-15T08:49:47.5583980Z make[1]: *** [internal-library-all_] Error 2
+2026-12-15T08:49:47.5584180Z make: *** [Lumen.all.library.variables] Error 2
+2026-12-15T08:49:47.5593260Z ##[error]Process completed with exit code 2.
