@@ -1,0 +1,9 @@
+Package: com.sam.lumen
+Name: Lumen
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Lumen overlay for Roblox (Delta core)
+Maintainer: Sam
+Author: Sam
+Section: Tweaks
+Depends: mobilesubstrate
