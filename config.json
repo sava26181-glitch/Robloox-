@@ -1,0 +1,17 @@
+cd ~/Documents/Il2CppDumper-Python
+cat > config.json << 'EOF'
+{
+  "DumpMethod": true,
+  "DumpField": true,
+  "DumpProperty": true,
+  "DumpAttribute": true,
+  "DumpFieldOffset": true,
+  "DumpMethodOffset": true,
+  "DumpTypeDefIndex": true,
+  "GenerateDummyDll": false,
+  "GenerateScript": true,
+  "RequireAnyKey": false,
+  "ForceIl2CppVersion": "29.1",
+  "ForceVersion": "29.1"
+}
+EOF
