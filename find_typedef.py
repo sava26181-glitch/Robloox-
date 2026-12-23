@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-import struct
+import struct, re
 
 data = open("global-metadata.dat", "rb").read()
 N = len(data)
 
-# strings base: <Module> at 0xfe3de, idx 29
 MODULE_POS = data.find(b"<Module>\0")
 T = MODULE_POS - 29
 print(f"strings base = {T:#x}")
@@ -17,42 +16,45 @@ def rs(idx):
     try: return data[pos:e].decode("ascii")
     except: return None
 
-# scan for tokens with prefix 0x02 (TypeDef): 0x02xxxxxx
-# Also requires first record's token to start at 0x02000001.
-import re
-hits = []
-# every 4 bytes scan for 0x02000001
-pat = struct.pack("<I", 0x02000001)
+ident = re.compile(r"^[A-Za-z_<][A-Za-z0-9_<>`.]*$")
+def valid(i):
+    s = rs(i); return s is not None and bool(ident.match(s))
+
+# TypeDef stride = 164
+# token is at some offset within record. find by alignment: token 0x02000001 at X, 0x02000002 at X+164 ...
+pat1 = struct.pack("<I", 0x02000001)
+hits1 = []
 s = 0
 while True:
-    p = data.find(pat, s)
+    p = data.find(pat1, s)
     if p == -1: break
-    hits.append(p)
-    s = p + 1
+    hits1.append(p); s = p + 1
 
-print(f"0x02000001 hits: {len(hits)}")
-for h in hits[:20]:
-    print(f"  {h:#x}")
+STRIDE = 164
+best = None
+for h in hits1:
+    # check sequence
+    ok = 0
+    for k in range(1, 50):
+        expected = 0x02000001 + k
+        v = struct.unpack_from("<I", data, h + k * STRIDE)[0]
+        if v == expected: ok += 1
+        else: break
+    if ok >= 30:
+        if best is None or ok > best[0]:
+            best = (ok, h)
+print("best chain:", best)
 
-# For each hit, try to deduce stride by looking where 0x02000002 sits
-pat2 = struct.pack("<I", 0x02000002)
-hits2 = []
-s = 0
-while True:
-    p = data.find(pat2, s)
-    if p == -1: break
-    hits2.append(p)
-    s = p + 1
-print(f"0x02000002 hits: {len(hits2)}")
-for h in hits2[:20]:
-    print(f"  {h:#x}")
-
-# if pair found, stride = delta
-if hits and hits2:
-    strides = {}
-    for a in hits:
-        for b in hits2:
-            d = b - a
-            if 0 < d < 200:
-                strides[d] = strides.get(d, 0) + 1
-    print("stride candidates:", sorted(strides.items(), key=lambda x: -x[1])[:10])
+if best:
+    ok, TOK_OFF = best
+    # find nameIndex: look for int32 in record pointing to "<Module>" (idx 29)
+    base0 = TOK_OFF - STRIDE  # token of record 0 = 0x02000001 at TOK_OFF
+    for field_off in range(0, STRIDE - 4, 4):
+        v = struct.unpack_from("<i", data, base0 + field_off)[0]
+        if v == 29:
+            print(f"nameIndex @ +{field_off}")
+    # also check for 0 name (empty <Module> namespace)
+    for field_off in range(0, STRIDE - 4, 4):
+        v = struct.unpack_from("<i", data, base0 + field_off)[0]
+        if v == 0:
+            print(f"zero (namespace?) @ +{field_off}")
